@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Random Quiz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="script.js" defer></script>
+  </head>
+  <body
+    class="bg-[#121214] text-white min-h-screen flex flex-col items-center justify-center p-4"
+  >
+    <h1 class="text-3xl font-bold mb-10 text-center">
+      <span class="text-[#3B82F6]">Simple</span> Random Quiz
+    </h1>
+    <main class="w-full max-w-sm">
+      <div class="w-full bg-[#2D2D34] h-2 rounded-full overflow-hidden mb-4">
+        <div
+          id="progress-bar"
+          class="bg-[#3B82F6] h-full w-0 transition-all duration-300"
+        ></div>
+      </div>
+
+      <section
+        id="quiz-card"
+        class="bg-[#1A1A1E] border border-[#2D2D34] p-6 rounded-xl flex flex-col gap-4"
+      >
+        <h2 id="question-text" class="text-xl font-bold text-center py-2">
+          What is 2 + 2?
+        </h2>
+
+        <div id="options-container" class="flex flex-col gap-2">
+          <!-- <button
+            class="option-btn w-full text-left bg-[#121214] border border-[#2D2D34] p-3 rounded-lg text-gray-400 hover:text-white transition-all"
+          >
+            3
+          </button>
+          <button
+            class="option-btn w-full text-left bg-[#121214] border border-[#2D2D34] p-3 rounded-lg text-gray-400 hover:text-white transition-all"
+          >
+            4
+          </button>
+          <button
+            class="option-btn w-full text-left bg-[#121214] border border-[#2D2D34] p-3 rounded-lg text-gray-400 hover:text-white transition-all"
+          >
+            5
+          </button> -->
+        </div>
+        <div class="btns flex flex-row gap-2">
+          <button
+            id="prev-btn"
+            class="w-full bg-[#121214] hover:bg-blue-600 font-bold p-3 rounded-lg mt-2 transition-all"
+          >
+            <i class="fa-solid fa-arrow-left mr-2"></i>
+            Prev
+          </button>
+          <button
+            id="submit-next-btn"
+            class="w-full bg-[#3B82F6] hover:bg-blue-600 font-bold p-3 rounded-lg mt-2 transition-all"
+          ></button>
+        </div>
+      </section>
+
+      <section
+        id="score-card"
+        class="bg-[#1A1A1E] border border-[#2D2D34] p-6 rounded-xl flex flex-col items-center gap-4 text-center absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-sm h-96 flex items-center justify-center shadow-lg hidden transition-all duration-300"
+      >
+        <h2 class="text-2xl font-bold">Quiz Finished!</h2>
+
+        <p class="text-gray-400 text-sm">You got</p>
+        
+        <div class="text-4xl font-black text-[#3B82F6]">
+          <!-- <span id="final-score">1</span> / 1 -->
+        </div>
+        <p id="failed-question" class="text-gray-400 text-sm">You failed question </p>
+
+        <button
+          id="restart-btn"
+          class="w-full bg-[#121214] border border-[#2D2D34] hover:border-gray-500 font-bold p-3 rounded-lg mt-2 transition-all"
+        >
+          Try Again
+        </button>
+      </section>
+    </main>
+  </body>
+</html>

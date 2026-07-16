@@ -1,0 +1,62 @@
+[
+{
+    "question": "Which planet in our solar system is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter"],
+    "correctAnswer": "Mars"
+  },
+  {
+    "question": "How many colors are there in a standard rainbow?",
+    "options": ["6", "7", "8"],
+    "correctAnswer": "7"
+  },
+  {
+    "question": "Which large mammal is known as the King of the Jungle?",
+    "options": ["Lion", "Tiger", "Elephant"],
+    "correctAnswer": "Lion"
+  },
+  {
+    "question": "What is the capital city of France?",
+    "options": ["London", "Berlin", "Paris"],
+    "correctAnswer": "Paris"
+  },
+  {
+    "question": "Which gas do humans need to breathe in to survive?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen"],
+    "correctAnswer": "Oxygen"
+  },
+  {
+    "question": "How many days are there in a standard non-leap year?",
+    "options": ["364", "365", "366"],
+    "correctAnswer": "365"
+  },
+  {
+    "question": "Which ocean is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean"],
+    "correctAnswer": "Pacific Ocean"
+  },
+  {
+    "question": "What is the hardest natural substance found on Earth?",
+    "options": ["Gold", "Iron", "Diamond"],
+    "correctAnswer": "Diamond"
+  },
+  {
+    "question": "How many continents are there on planet Earth?",
+    "options": ["5", "6", "7"],
+    "correctAnswer": "7"
+  },
+  {
+    "question": "Which animal is known as the Ship of the Desert?",
+    "options": ["Camel", "Horse", "Donkey"],
+    "correctAnswer": "Camel"
+  },
+  {
+    "question": "What is the primary food source for Giant Pandas?",
+    "options": ["Eucalyptus leaves", "Bamboo", "Fish"],
+    "correctAnswer": "Bamboo"
+  },
+  {
+    "question": "Which shape has exactly three sides and three vertical corners?",
+    "options": ["Square", "Circle", "Triangle"],
+    "correctAnswer": "Triangle"
+  }
+]
